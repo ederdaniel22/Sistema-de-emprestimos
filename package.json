@@ -1,4 +1,14 @@
 {
+  "name": "projetos-prontos",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Eder Daniel Domingues",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "dependencies": {
     "localtunnel": "^2.0.2"
   }
